@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-04T07:55:40.948011+00:00",
+  "fetched_at": "2026-12-04T20:49:39.412136+00:00",
   "player": {
     "tag": "#G9UPL22PQ",
     "name": "Varshini_4ever",
     "townHallLevel": 15,
     "townHallWeaponLevel": 1,
     "expLevel": 113,
-    "trophies": 20,
+    "trophies": 28,
     "bestTrophies": 349,
     "warStars": 198,
     "attackWins": 0,
@@ -16,7 +16,7 @@
     "bestBuilderBaseTrophies": 2795,
     "role": "coLeader",
     "warPreference": "out",
-    "donations": 0,
+    "donations": 56,
     "donationsReceived": 0,
     "clanCapitalContributions": 239932,
     "clan": {
@@ -175,10 +175,10 @@
       {
         "name": "Friend in Need",
         "stars": 2,
-        "value": 6268,
+        "value": 6323,
         "target": 25000,
         "info": "Donate 25000 capacity worth of reinforcements to Clanmates",
-        "completionInfo": "Total capacity donated: 6268",
+        "completionInfo": "Total capacity donated: 6323",
         "village": "home"
       },
       {
@@ -256,10 +256,10 @@
       {
         "name": "Sharing is caring",
         "stars": 1,
-        "value": 289,
+        "value": 290,
         "target": 2000,
         "info": "Donate 2000 Spell storage capacity worth of Spells",
-        "completionInfo": "Total Spell capacity donated: 289",
+        "completionInfo": "Total Spell capacity donated: 290",
         "village": "home"
       },
       {
@@ -364,10 +364,10 @@
       {
         "name": "Well Seasoned",
         "stars": 3,
-        "value": 66105,
+        "value": 66145,
         "target": 50000,
         "info": "Earn 50000 points in Season Challenges",
-        "completionInfo": "Total Season Challenges points: 66105",
+        "completionInfo": "Total Season Challenges points: 66145",
         "village": "home"
       },
       {
@@ -577,6 +577,188 @@
           "small": "https://api-assets.clashofclans.com/labels/64/H75LWbZqe5Lm2rXYUrEDgQNa3kpZdtFCjiyvnNSvh00.png",
           "medium": "https://api-assets.clashofclans.com/labels/128/H75LWbZqe5Lm2rXYUrEDgQNa3kpZdtFCjiyvnNSvh00.png"
         }
+      }
+    ],
+    "heroEquipment": [
+      {
+        "name": "Giant Gauntlet",
+        "level": 12,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Rocket Spear",
+        "level": 18,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Spiky Ball",
+        "level": 13,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Frozen Arrow",
+        "level": 18,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Fireball",
+        "level": 14,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Snake Bracelet",
+        "level": 17,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Dark Crown",
+        "level": 11,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Lavaloon Puppet",
+        "level": 12,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Meteor Staff",
+        "level": 11,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Revenge Deck",
+        "level": 18,
+        "maxLevel": 27,
+        "village": "home"
+      },
+      {
+        "name": "Barbarian Puppet",
+        "level": 7,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Rage Vial",
+        "level": 9,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Archer Puppet",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Invisibility Vial",
+        "level": 15,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Eternal Tome",
+        "level": 12,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Life Gem",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Seeking Shield",
+        "level": 13,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Royal Gem",
+        "level": 15,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Earthquake Boots",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Vampstache",
+        "level": 15,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Giant Arrow",
+        "level": 14,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Healer Puppet",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Rage Gem",
+        "level": 15,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Henchmen Puppet",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Dark Orb",
+        "level": 7,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Metal Pants",
+        "level": 8,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Noble Iron",
+        "level": 6,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Fire Heart",
+        "level": 15,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Flame Blower",
+        "level": 11,
+        "maxLevel": 18,
+        "village": "home"
+      },
+      {
+        "name": "Healing Tome",
+        "level": 1,
+        "maxLevel": 18,
+        "village": "home"
       }
     ],
     "troops": [
@@ -1066,188 +1248,6 @@
             "village": "home"
           }
         ],
-        "village": "home"
-      }
-    ],
-    "heroEquipment": [
-      {
-        "name": "Giant Gauntlet",
-        "level": 12,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Rocket Spear",
-        "level": 18,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Spiky Ball",
-        "level": 13,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Frozen Arrow",
-        "level": 18,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Fireball",
-        "level": 14,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Snake Bracelet",
-        "level": 17,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Dark Crown",
-        "level": 11,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Lavaloon Puppet",
-        "level": 12,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Meteor Staff",
-        "level": 11,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Revenge Deck",
-        "level": 18,
-        "maxLevel": 27,
-        "village": "home"
-      },
-      {
-        "name": "Barbarian Puppet",
-        "level": 7,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Rage Vial",
-        "level": 9,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Archer Puppet",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Invisibility Vial",
-        "level": 15,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Eternal Tome",
-        "level": 12,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Life Gem",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Seeking Shield",
-        "level": 13,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Royal Gem",
-        "level": 15,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Earthquake Boots",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Vampstache",
-        "level": 15,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Giant Arrow",
-        "level": 14,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Healer Puppet",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Rage Gem",
-        "level": 15,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Henchmen Puppet",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Dark Orb",
-        "level": 7,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Metal Pants",
-        "level": 8,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Noble Iron",
-        "level": 6,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Fire Heart",
-        "level": 15,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Flame Blower",
-        "level": 11,
-        "maxLevel": 18,
-        "village": "home"
-      },
-      {
-        "name": "Healing Tome",
-        "level": 1,
-        "maxLevel": 18,
         "village": "home"
       }
     ],
