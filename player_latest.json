@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T07:30:18.448022+00:00",
+  "fetched_at": "2026-12-06T20:29:52.870313+00:00",
   "player": {
     "tag": "#G9UPL22PQ",
     "name": "Varshini_4ever",
@@ -166,10 +166,10 @@
       {
         "name": "Unbreakable",
         "stars": 1,
-        "value": 43,
+        "value": 44,
         "target": 250,
         "info": "Successfully defend against 250 attacks",
-        "completionInfo": "Total defenses won: 43",
+        "completionInfo": "Total defenses won: 44",
         "village": "home"
       },
       {
@@ -978,7 +978,7 @@
       },
       {
         "name": "Grand Warden",
-        "level": 33,
+        "level": 34,
         "maxLevel": 90,
         "equipment": [
           {
