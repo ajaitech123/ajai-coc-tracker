@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-12-13T21:33:35.285964+00:00",
+  "fetched_at": "2026-12-14T14:02:17.564433+00:00",
   "player": {
     "tag": "#G9UPL22PQ",
     "name": "Varshini_4ever",
     "townHallLevel": 15,
     "townHallWeaponLevel": 1,
     "expLevel": 113,
-    "trophies": 76,
+    "trophies": 0,
     "bestTrophies": 349,
     "warStars": 198,
     "attackWins": 0,
@@ -41,10 +41,9 @@
       "id": 44000022,
       "name": "Brass League I"
     },
-    "currentLeagueGroupTag": "#9P9C9CP",
-    "currentLeagueSeasonId": 1796619600,
-    "previousLeagueGroupTag": "#99PC0J9",
-    "previousLeagueSeasonId": 1796014800,
+    "currentLeagueSeasonId": 0,
+    "previousLeagueGroupTag": "#9P9C9CP",
+    "previousLeagueSeasonId": 1796619600,
     "achievements": [
       {
         "name": "Bigger Coffers",
