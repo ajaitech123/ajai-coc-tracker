@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T04:58:21.591375+00:00",
+  "fetched_at": "2026-12-20T12:13:39.246860+00:00",
   "player": {
     "tag": "#G9UPL22PQ",
     "name": "Varshini_4ever",
@@ -165,10 +165,10 @@
       {
         "name": "Unbreakable",
         "stars": 1,
-        "value": 45,
+        "value": 46,
         "target": 250,
         "info": "Successfully defend against 250 attacks",
-        "completionInfo": "Total defenses won: 45",
+        "completionInfo": "Total defenses won: 46",
         "village": "home"
       },
       {
